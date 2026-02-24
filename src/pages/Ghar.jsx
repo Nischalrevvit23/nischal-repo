@@ -23,12 +23,7 @@ export default function Ghar() {
         </h2>
 
         <p className="text-justify py-6 pr-10 text-gray-700">
-          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut dolor
-          ipsa explicabo autem enim quasi animi repudiandae impedit,
-          exercitationem iste fugiat quidem voluptatum fuga nobis fugit
-          consectetur. Aliquam consectetur natus laboriosam suscipit quibusdam
-          alias excepturi mollitia, assumenda ducimus impedit animi accusamus
-          dignissimos inventore sint blanditiis dicta veritatis perferendis.
+          tara baji loi loi
         </p>
 
         <button className="mt-4 px-6 py-2 bg-sky-500 text-white rounded-lg hover:bg-gray-800 transition block shadow-lg">
